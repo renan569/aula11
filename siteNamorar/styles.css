@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 24px;
+
+}
+
+button{
+    font-size: 24px;
+    padding: 16px 30px;
+}
+
+#sim {
+    background-color: blue;
+}
+#nao {
+    background-color: green;
+}
